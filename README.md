@@ -95,4 +95,4 @@ I am currently strengthening my portfolio in:
 
 ## Connect with me
 
-[LinkedIn](PASTE-YOUR-LINKEDIN-URL-HERE)
+[LinkedIn]((https://www.linkedin.com/in/idris-muzaffar-ariff/))
